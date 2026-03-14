@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Edit Recipe</title>
+</head>
+<body>
+
+<nav>
+    <a href="HomePage.html">Home |</a>
+    <a href="categories.html">Recipes |</a>
+    <a href="favorites.html">Favorites |</a>
+    <a href="Admin Dashboard.html">Dashboard |</a>
+    <a href="login.html">Logout</a>
+</nav>
+
+<h1>Edit Recipe</h1>
+
+<form>
+    <label>Recipe ID:</label><br>
+    <input type="text" name="recipe-id" value=><br><br>
+
+    <label>Recipe Name:</label><br>
+    <input type="text" name="recipe-name" value><br><br>
+
+    <label>Course Name:</label><br>
+    <select name="course">
+    <option value="appetizers">Appetizers</option>
+        <option value="main-course">Main Course</option>
+        <option value="dessert">Dessert</option>
+    </select><br><br>
+
+    <label>Ingredients (Name - Quantity):</label><br>
+    <input type="text" name="ingredient1" value=><br>
+    <input type="text" name="ingredient2" value=><br>
+    <input type="text" name="ingredient3" value=><br><br>
+
+    <label>Description / Instructions:</label><br>
+    <textarea rows="5" cols="40"></textarea><br><br>
+
+    <button type="submit">Save Changes</button>
+</form>
+
+</body>
+</html>

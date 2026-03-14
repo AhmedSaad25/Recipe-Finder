@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Add New Recipe</title>
+</head>
+<body>
+
+    <nav>
+        <a href="HomePage.html">Home |</a>
+        <a href="categories.html">Recipes |</a>
+        <a href="favorites.html">Favorites |</a>
+        <a href="Admin Dashboard.html">Dashboard |</a>
+        <a href="login.html">Logout</a>
+    </nav>
+
+    <h1>Add New Recipe</h1>
+
+    <form>
+        <label>Recipe ID:</label><br>
+        <input type="text" name="recipe-id"><br><br>
+
+        <label>Recipe Name:</label><br>
+        <input type="text" name="recipe-name"><br><br>
+
+        <label>Course Name:</label><br>
+        <select name="course">
+            <option value="appetizers">Appetizers</option>
+            <option value="main-course">Main Course</option>
+            <option value="dessert">Dessert</option>
+        </select><br><br>
+
+        <label>Ingredients:</label><br>
+        <input type="text" name="ingredient1" placeholder="Ingredient 1"><br>
+        <input type="text" name="ingredient2" placeholder="Ingredient 2"><br><br>
+
+        <label>Description:</label><br>
+        <textarea rows="5" cols="40"></textarea><br><br>
+
+        <button type="submit">Add Recipe</button>
+    </form>
+
+</body>
+</html>
